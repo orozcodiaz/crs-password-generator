@@ -1,0 +1,16 @@
+{
+  "name": "crs-password-generator",
+  "version": "1.0.0",
+  "description": "Generate a password in the format: two words (capitalized), 2 numbers, exclamation mark (e.g. CuseyHusey34!)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node -e \"const g=require('.'); for(let i=0;i<5;i++) console.log(g.generatePassword());\""
+  },
+  "keywords": [
+    "password",
+    "generator",
+    "random"
+  ],
+  "author": "",
+  "license": "ISC"
+}
